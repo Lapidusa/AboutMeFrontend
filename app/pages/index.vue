@@ -14,7 +14,7 @@ onMounted(() => {
 
 
 <template>
-  <Header class="header-component"/>
+  <Header/>
   <div class="space" style="background: black"></div>
   <MainBlock />
 </template>
