@@ -1,0 +1,92 @@
+{
+  "StartPage": {
+    "Title": "hi, i'm diana",
+    "Description": "I'm a fullstack developer focused on Nuxt (Vue) and FastAPI, with a strong design background. I know how to combine visual aesthetics and structured architecture in projects of any complexity."
+  },
+
+  "Buttons": {
+    "Contact_me": "Contact me"
+  },
+
+  "Menu": {
+    "About": "about me",
+    "Projects": "projects",
+    "Contacts": "contacts"
+  },
+
+  "About_Me": {
+    "title": "about me",
+    "description": "I'm a fullstack developer who doesn’t just write code — I'm in love with architecture, logic, and visual clarity. I work with Nuxt + FastAPI, juggling backend, frontend, and the dark corners of admin panels. Formerly a designer, so I know how to make things both beautiful and usable. I love structure, I'm not afraid of complex tasks, and yes, I can happily sink into pixel tweaking or API polishing until everything is perfect. ✨"
+  },
+
+  "Why_Me": {
+    "title": "why me",
+    "items": [
+      "Full development cycle — from architecture planning to deployment and testing. I handle everything: frontend, backend, database, APIs, integrations.",
+      "Nuxt + FastAPI — I move confidently in these tech stacks, quickly building MVPs and scalable solutions.",
+      "Design background — I understand visuals, UX, and aesthetics. Not just 'works somehow', but 'feels alive and intuitive'.",
+      "Reactive adaptation — I don’t crack under pressure and always look for simple solutions to complex problems.",
+      "I understand the task, not just the spec — if something seems off, I’ll ask. I dive deep into the project."
+    ]
+  },
+
+  "Tech_Stack": {
+    "title": "my stack",
+    "items": [
+      {
+        "category": "Frontend",
+        "description": "I work with Vue.js 2/3 and Nuxt.js — a great combo for building responsive interfaces. I use Pinia for state management, i18n for multilingual support, Axios and TypeScript for reliability and developer comfort, and Three.js for 3D models."
+      },
+      {
+        "category": "Build Tools",
+        "description": "I often choose Vite for its speed and simplicity, and I’m also familiar with Webpack."
+      },
+      {
+        "category": "Layout",
+        "description": "Built on HTML5 and CSS3, I use Tailwind CSS and Bootstrap 5 for fast and clean layouts, and SCSS/SASS with BEM for structured and maintainable code."
+      },
+      {
+        "category": "Other Tools",
+        "description": "Git for version control, Figma and Photoshop for design work, Swagger and Postman for API testing."
+      },
+      {
+        "category": "Backend",
+        "description": "FastAPI — a modern and convenient framework I actively work with. I use Pydantic, Alembic, and SQLAlchemy for data handling, along with JWT, Redis, and Docker for building reliable services."
+      },
+      {
+        "category": "Databases",
+        "description": "PostgreSQL and MySQL — reliable solutions I’m experienced with."
+      }
+    ]
+  },
+
+  "Services": {
+    "title": "services",
+    "items": [
+      "Web app architecture design: database structure, routes, components",
+      "Backend logic development with FastAPI: authentication, CRUD, integrations, business logic",
+      "Creating adaptive interfaces with Vue/Nuxt, with a focus on UX and cross-browser compatibility",
+      "Testing and debugging: stability, logic, bug fixing on both client and server sides",
+      "Build setup, environment configuration, and deployment to server with Nginx and systemd"
+    ]
+  },
+
+  "Contacts": {
+    "title": "contacts",
+    "items": [
+      {
+        "name": "Telegram",
+        "qr_code": ""
+      },
+      {
+        "name": "WhatsApp",
+        "qr_code": ""
+      }
+    ]
+  },
+
+  "Accessibility": {
+    "changeThemeDark": "Change to a dark theme",
+    "changeThemeLight": "Change to a light theme"
+  }
+}
