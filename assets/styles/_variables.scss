@@ -1,0 +1,15 @@
+$stroke-glass-btn: rgba(255, 255, 255, 0.5);
+
+:root {
+  --color-primary: #4f46e5;
+  --gradient-background: linear-gradient(90deg,rgba(221, 221, 237, 1) 0%, rgba(255, 255, 255, 1) 50%, rgba(221, 221, 237, 1) 100%);
+  --color-text: #111827;
+  --gradient-title: linear-gradient(0deg, #000 0%, #52688a 100%);
+}
+
+.dark {
+  --color-primary: #818cf8;
+  --gradient-background: linear-gradient(90deg,rgba(0, 4, 20, 1) 0%, rgba(0, 0, 0, 1) 50%, rgba(0, 4, 20, 1) 100%);
+  --color-text: #ffffff;
+  --gradient-title: linear-gradient(0deg, #ffffff 0%, #52688a 100%);
+}

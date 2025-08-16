@@ -17,8 +17,22 @@ export default defineNuxtConfig({
     '@components': resolve(__dirname, 'components'),
     '@composable': resolve(__dirname, 'composable'),
   },
-  components: true,
-  modules: ['@pinia/nuxt', '@nuxtjs/tailwindcss', '@nuxtjs/i18n'],
+  components: [
+    {
+      path: '~/components',
+      pathPrefix: false,
+    },
+    {
+      path: '~/layouts',
+      pathPrefix: false,
+    }
+  ],
+  modules: [
+    '@pinia/nuxt',
+    '@nuxtjs/tailwindcss',
+    '@nuxtjs/i18n',
+    '@nuxt/image',
+  ],
   i18n: {
     defaultLocale: 'en',
     strategy: 'prefix_except_default',
@@ -29,4 +43,12 @@ export default defineNuxtConfig({
     ],
     langDir: 'locales/',
   },
+  image: {
+    provider: 'ipx',
+    dir: resolve(__dirname, 'public'),
+    domains: [],
+  },
+  css: [
+    '@assets/styles/main.scss',
+  ],
 })

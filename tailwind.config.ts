@@ -3,16 +3,16 @@ export default {
   content: [
     './components/**/*.{vue,js,ts}',
     './pages/**/*.{vue,js,ts}',
-    './layouts/**/*.{vue,js,ts}',
     './app.vue',
   ],
   theme: {
+    darkMode: "class",
     extend: {
       colors: {
         'color-text':'var(--color-text)',
       },
       backgroundImage: {
-        'gradient-background': 'var(--color-background)',
+        'gradient-background': 'var(--gradient-background)',
         'gradient-title': 'var(--gradient-title)',
       },
     }

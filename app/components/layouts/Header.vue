@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import ToggleTheme from "~/components/inputs/ToggleTheme.vue";
 </script>
 
 <template>
@@ -14,6 +15,9 @@
         <li class="header__item">
           <a href="" class="header__link link">{{ $t('Menu.Contacts')}}</a>
         </li>
+        <li class="header__item">
+          <ToggleTheme/>
+        </li>
       </ul>
     </nav>
   </header>
@@ -23,7 +27,7 @@
 @use '@assets/styles/mixins' as *
 
 .header
-  @apply fixed top-0 w-full bg-black/10 text-white backdrop-blur-[35px] z-10
+  @apply fixed top-0 w-full bg-gradient-background text-color-text font-bold backdrop-blur-[35px] z-10
   padding: clamp(12px, 2vw, 24px)
 
   &__nav

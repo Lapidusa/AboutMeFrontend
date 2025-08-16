@@ -5,6 +5,6 @@
 </template>
 <style lang="sass">
 html
-  @apply bg-black
+  @apply bg-gradient-background
 
 </style>

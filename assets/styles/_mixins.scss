@@ -2,5 +2,11 @@
   font-size: clamp(0.875rem, 2vw, 1.25rem);
 }
 @mixin text-gradient-title{
-  @apply w-full font-black uppercase bg-clip-text text-transparent
+  @apply w-full font-black uppercase bg-clip-text text-transparent bg-gradient-title;
+}
+
+@mixin btn-glass{
+  background: rgba(255, 255, 255, 0.1);;
+  @apply text-color-text rounded-full
+  border: 1px solid $stroke-glass-btn;
 }
